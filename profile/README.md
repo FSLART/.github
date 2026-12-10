@@ -10,9 +10,15 @@ Designing, building and racing electric cars.
 
 </div>
 
-## 🏆 2026 Results
+## 🏆 2026 Results Class 1
 
 | Competition | Overall |
 |---|---|
 | Formula Student Portugal | **5th** |
 | Formula Student Spain | **19th** |
+
+## 🏆 2025 Results Class 2
+
+| Competition | Overall |
+|---|---|
+| Formula Student Portugal | **2nd** |
